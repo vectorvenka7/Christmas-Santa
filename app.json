@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Christmas Santa",
+    "slug": "christmas-santa",
+    "scheme": "christmassanta",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#B91C2C"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.christmassanta.app"
+    },
+    "android": {
+      "package": "com.christmassanta.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#B91C2C"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
